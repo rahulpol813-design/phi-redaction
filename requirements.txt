@@ -1,0 +1,26 @@
+# Priority 1: Structured DICOM Header Anonymization
+pydicom>=3.0.2
+
+# Testing (Optional, for standalone stage verification)
+pytest>=8.0.0
+
+#loading env file
+python-dotenv
+
+# Priority 2 & 3: Azure Health Data Services De-identification (Free-Text Tags & Clinical Reports)
+azure-health-deidentification>=1.0.0
+azure-identity>=1.19.0
+azure-ai-textanalytics
+
+# Priority 2 & 3 (Alternative Provider): Azure AI Language / Text Analytics PII
+azure-ai-textanalytics>=5.3.0
+
+# Priority 4: Burned-In Pixel PHI Redaction (OCR + Bounding-Box Masking)
+pytesseract>=0.3.13
+Pillow>=10.0.0
+numpy>=1.26.0
+
+# Optional (Phase 2): Azure AI Vision Read API for AzureVisionOcrEngine
+azure-ai-vision-imageanalysis>=1.0.0
+
+

@@ -1,0 +1,23 @@
+# Provider switch: "deid" | "text_analytics"
+TEXT_ANONYMIZER_PROVIDER=deid
+
+# OCR Provider switch: "tesseract" | "azure_vision"
+OCR_PROVIDER=azure_vision
+
+
+# Provider A: Azure Health Data Services De-identification
+AZURE_HEALTH_DEIDENTIFICATION_ENDPOINT=https://<your-deid-service>.deid.azure.com
+
+# Provider B: Azure AI Language (Text Analytics)
+AZURE_LANGUAGE_ENDPOINT=https://<your-resource-name>.cognitiveservices.azure.com/
+AZURE_LANGUAGE_KEY=<your-api-key>
+
+# Local Tesseract (optional if tesseract.exe is already on your Windows PATH)
+TESSERACT_CMD=C:\Program Files\Tesseract-OCR\tesseract.exe
+
+# Azure AI Vision
+AZURE_VISION_ENDPOINT=https://<your-resource-name>.cognitiveservices.azure.com/
+AZURE_VISION_KEY=<your-vision-api-key>
+
+# vscode debugging
+PYTHONPATH=.
